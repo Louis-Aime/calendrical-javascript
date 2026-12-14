@@ -24,6 +24,7 @@
 <body class="centered">
 <section class="centered"><h1 class="panelhead">Custom calendars and extended date display</h1></section>
 <div>
+  <details class="inline"><summary>Date, time, mode</summary>
 	<section class="panel"><h2 class="panelhead">Date, time, mode</h2>
 		<section class="centered"><!-- setting date -->
 			<table class="centered">
@@ -173,6 +174,8 @@
 			 </table>
 		</section>
 	</section>
+  </details>
+  <details class="inline"><summary>General options</summary>
 	<section class="panel centered autoscroll"><h2 class="panelhead">General options</h2>
 		<form name="Locale">
 			<section class="centered">
@@ -229,14 +232,13 @@
 						<option value="gregory">gregorian (proleptic)</option>
 						<option value="hebrew">hebrew</option>
 						<option value="indian">indian (1957)</option>
-						<option value="islamic">islamic standard</option>
+						<option value="islamic-civil">islamic epoch 16/7/622 jul.</option>
+						<option value="islamic-tbla">islamic epoch 15/7/622 jul.</option>
 						<option value="islamic-umalqura">islamic Umm al-Qura</option>
-						<option value="islamic-tbla">islamic astronomical</option>
-						<option value="islamic-civil">islamic civil</option>
 						<option value="islamic-rgsa">islamic of Saudi Arabia</option>
 						<option value="iso8601">ISO 8601</option>
 						<option value="japanese">japanese</option>
-						<option value="persian">persian</option>
+						<option value="persian">persian, 33 year cycle</option>
 						<option value="roc">people's republic of China</option>
 						</select> 
 					</td>
@@ -282,6 +284,8 @@
 			</section>
 		</form>
 	</section>
+  </details>
+  <details class="inline"><summary>Field options : date</summary>
 	<section class="panel centered autoscroll"><h2 class="panelhead">Field options : date</h2>
 		<form name="dateOptions">
 			<section>
@@ -377,6 +381,8 @@
 			</section>
 		</form>
 	</section>
+  </details>
+  <details class="inline"><summary>Field options : time</summary>
 	<section class="panel centered autoscroll"><h2 class="panelhead">Field options : time</h2>
 		<form name="timeOptions">
 			<table class="centered"> 
@@ -486,6 +492,7 @@
 			</table>
 		</form>
 	</section>
+  </details>
 </div>
 <section><h2 class="panelhead">Display</h2></section>
 <div class="centered autoscroll">
@@ -542,7 +549,7 @@
  <p>References&nbsp;: 
 	<a target="_blank" href="http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry">Language subtag registry</a>, 
 	<a target="_blank" href="http://twiki.org/cgi-bin/xtra/tzdatepick.html">Time zone names</a>
- <br>© 2017-2024 <a href="http://www.calendriermilesien.org">www.calendriermilesien.org</a></p>
+ <br>© 2017-2026 <a href="http://www.calendriermilesien.org">www.calendriermilesien.org</a></p>
 </footer>
 </body>
 </html>

@@ -24,6 +24,7 @@
 <body class="centered">
 <section class="centered"><h1 class="panelhead">Calendriers utilisateurs et affichage étendu des dates</h1></section>
 <div>
+  <details class="inline"><summary>Calendrier, date, heure</summary>
 	<section class="panel"><h2 class="panelhead">Calendrier, date, heure</h2>
 		<section class="centered"><!-- calendar and date setting -->
 			<table class="centered">
@@ -173,7 +174,9 @@
 			 </table>
 		</section>
 	</section>
-	<section class="panel centered autoscroll"><h2 class="panelhead">Options générales</h2>
+  </details>
+  <details class="inline"><summary>Options générales</summary>
+  <section class="panel centered autoscroll"><h2 class="panelhead">Options générales</h2>
 		<form name="Locale">
 			<section class="centered">
 				<table class="centered"> 
@@ -229,15 +232,13 @@
 						<option value="gregory">grégorien proleptique</option>
 						<option value="hebrew">hébraïque</option>
 						<option value="indian">indien moderne</option>
-						<option value="islamic">islamique standard</option>
+						<option value="islamic-civil">islamique origine 16/7/622 jul.</option>
+						<option value="islamic-tbla">islamique 15/7/622 jul.</option>
 						<option value="islamic-umalqura">islamique Umm al-Qura</option>
-						<option value="islamic-tbla">islamique tabulaire astronomique</option>
-						<option value="islamic-civil">islamique tabulaire civil</option>
-						<option value="islamic-rgsa">islamique, Arabie saoudite</option>
 						<option value="iso8601">ISO 8601</option>
 						<option value="japanese">japonais impérial</option>
-						<option value="persian">persan</option>
-						<option value="roc">chinois républicain</option>
+						<option value="persian">persan, cycle 33 ans</option>
+						<option value="roc">républicain chinois (mois juliens)</option>
 						</select> 
 					</td>
 				   </tr>
@@ -282,6 +283,8 @@
 			</section>
 		</form>
 	</section>
+  </details>
+  <details class="inline"><summary>Options par champ : date</summary>
 	<section class="panel centered autoscroll"><h2 class="panelhead">Options par champ : date</h2>
 		<form name="dateOptions">
 			<section>
@@ -377,6 +380,8 @@
 			</section>
 		</form>
 	</section>
+  </details>
+  <details class="inline"><summary>Options par champ : heure</summary>
 	<section class="panel centered autoscroll"><h2 class="panelhead">Options par champ : heure</h2>
 		<form name="timeOptions">
 			<table class="centered"> 
@@ -486,6 +491,7 @@
 			</table>
 		</form>
 	</section>
+  </details>
 </div>
 <section><h2 class="panelhead">Affichages calculés</h2></section>
 <div class="centered autoscroll">
@@ -542,7 +548,7 @@
  <p>Références&nbsp;: 
 	<a target="_blank" href="http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry">Codes langues Unicode</a>, 
 	<a target="_blank" href="http://twiki.org/cgi-bin/xtra/tzdatepick.html">Codes zones horaires</a>
- <br>© 2017-2024 <a href="http://www.calendriermilesien.org">www.calendriermilesien.org</a></p>
+ <br>© 2017-2026 <a href="http://www.calendriermilesien.org">www.calendriermilesien.org</a></p>
 </footer>
 </body>
 </html>

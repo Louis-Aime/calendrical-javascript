@@ -23,6 +23,9 @@ table.centered {
 	margin-right: auto;
 	text-align: center;
 }
+.inline {
+	display : inline-table;
+}
 .panel {
 	width: 360px;
 	height: 360px;
